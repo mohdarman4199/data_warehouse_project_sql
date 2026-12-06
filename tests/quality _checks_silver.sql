@@ -1,6 +1,8 @@
+/*
 =================================================
 Quality Checks
 =================================================
+*/
 -- Check for Nulls or Duplicates in Primary Key
 SELECT
 cst_id,
